@@ -1,6 +1,6 @@
 # Gam Gam – Privacy Policy
 
-*Last updated: 7 December 2026*
+*Last updated: 10 December 2026*
 
 Gam Gam is a free backgammon game for Android and iOS developed by Arina Roiter ("we").
 
@@ -22,14 +22,21 @@ game server. This data is used only to run the game. It is not linked to your
 identity, is not used for advertising or analytics, and is not shared with or sold
 to any third party. Room data and chat messages are discarded when the game ends.
 
-## Tips (in-app purchases)
+## Tips and Gam Gam Pro (in-app purchases)
 
-Gam Gam lets you leave an optional tip. Payments are handled entirely by Apple
-(App Store) or Google (Google Play); we never see your card or payment details.
-To confirm a tip, we use RevenueCat, a purchase service, which receives the same
-random device ID and the purchase details (which tip and when). This information
-is used only to process and record the tip. Purchase records are kept by
-RevenueCat and the app stores as required for refunds and accounting.
+Gam Gam lets you leave an optional tip, and offers Gam Gam Pro, an optional
+auto-renewable subscription (monthly or yearly) that unlocks extra features.
+Payments are handled entirely by Apple (App Store) or Google (Google Play); we
+never see your card or payment details.
+
+To confirm a purchase, we use RevenueCat, a purchase service, which receives the
+same random device ID and the purchase details (which product, and when). For Gam
+Gam Pro, RevenueCat also provides your subscription status, and our game server may
+check that status to confirm that Pro features are active. This information is used
+only to process and record purchases and to unlock the features you paid for.
+Purchase records are kept by RevenueCat and the app stores as required for
+refunds and accounting. You can manage or cancel your subscription at any time in
+your Apple ID or Google Play subscription settings.
 
 ## Security
 
